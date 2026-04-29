@@ -1,0 +1,17 @@
+sql:
+  dialect: psql
+  pattern: "init/00_schema.sql"
+  schemas:
+    - public
+
+plugins:
+  models:
+    pkgname: models
+    destination: ./models
+  factory:
+    disabled: true
+  dbinfo:
+    disabled: true
+
+no_tests: true
+struct_tag_casing: snake
